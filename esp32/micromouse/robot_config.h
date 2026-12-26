@@ -6,7 +6,7 @@
 #ifndef ROBOT_CONFIG_H
 #define ROBOT_CONFIG_H
 
-#define TEAM_ID          "T00"     /* same as in solver.c */
+#define TEAM_ID          "T18"     /* same as in solver.c */
 
 /* ---- Maze (set before check-in; no changes after the maze is shown) ---- */
 #define MAZE_WIDTH       8
@@ -22,29 +22,30 @@
 #define MM_RADIOS_ENABLED 0
 
 /* ---- Pins (fill in from your schematic, M3) ---------------------------- */
-#define PIN_BUTTON_START  -1       /* TODO M3 */
-#define PIN_BUTTON_RESET  -1       /* TODO M3 */
-#define PIN_LED           -1       /* TODO M3 */
-#define PIN_BATTERY_ADC   -1       /* TODO M3: an ADC1 pin (classic ESP32: GPIO 32-39) */
+#define PIN_BUTTON_START  23       
+#define PIN_BUTTON_RESET  23       
+#define PIN_LED           19       
+#define PIN_BUZZER        4        /*added by us: active buzzer */
+#define PIN_BATTERY_ADC   36       /* TODO M3: an ADC1 pin (classic ESP32: GPIO 32-39) */
 
-#define PIN_I2C_SDA       -1       /* TODO M3 */
-#define PIN_I2C_SCL       -1       /* TODO M3 */
+#define PIN_I2C_SDA       21       
+#define PIN_I2C_SCL       22       
 /* one XSHUT pin per ToF sensor, in this order: left, front-left, front,
  * front-right, right (use -1 for a sensor you do not fit) */
-#define PIN_TOF_XSHUT     { -1, -1, -1, -1, -1 }   /* TODO M3 */
+#define PIN_TOF_XSHUT     { 5, 14, 16, 17, 18 }   
 
-#define PIN_MOTOR_L_IN1   -1       /* TODO M3 */
-#define PIN_MOTOR_L_IN2   -1
-#define PIN_MOTOR_L_PWM   -1
-#define PIN_MOTOR_R_IN1   -1
-#define PIN_MOTOR_R_IN2   -1
-#define PIN_MOTOR_R_PWM   -1
-#define PIN_MOTOR_STBY    -1
+#define PIN_MOTOR_L_IN1   25       
+#define PIN_MOTOR_L_IN2   26
+#define PIN_MOTOR_L_PWM   -1        /* Not used in : DRV8833 */
+#define PIN_MOTOR_R_IN1   27
+#define PIN_MOTOR_R_IN2   13
+#define PIN_MOTOR_R_PWM   -1        /* Not used in : DRV8833 */
+#define PIN_MOTOR_STBY    -1        /* Not used in : DRV8833 */
 
-#define PIN_ENC_L_A       -1       /* TODO M4 */
-#define PIN_ENC_L_B       -1
-#define PIN_ENC_R_A       -1
-#define PIN_ENC_R_B       -1
+#define PIN_ENC_L_A       32       /* TODO M4 */
+#define PIN_ENC_L_B       33
+#define PIN_ENC_R_A       34
+#define PIN_ENC_R_B       35
 
 /* ---- Calibration (measured on YOUR robot) ------------------------------ */
 #define CELL_MM              180.0f   /* centre to centre */
